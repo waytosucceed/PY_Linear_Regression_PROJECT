@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width: device-width, initial-scale=1.0">
+    <title>PROJECT</title>
+    <link rel="icon" type="image/x-icon" href="Logo_last.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffde57;
+            text-align: center;
+            color: #333;
+            word-wrap: break-word;
+        }
+
+        .header {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            padding: 5px 30px;
+            background-color: white;
+            text-align: left;
+        }
+
+        .logo {
+            width: 5%;
+        }
+
+        img {
+            vertical-align: middle;
+        }
+
+        .header-image {
+            width: 30%;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            margin: 1rem 2rem;
+            padding: 1rem;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #007bff;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.5;
+            margin: 20px 2rem;
+            margin-bottom: 0 !important;
+        }
+
+        .highlight {
+            background: #eee;
+            padding: 10px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .image-container {
+            margin: 20px 0;
+        }
+
+        .image-container img {
+            width: 100%;
+            max-width: 250px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .footer {
+            background: #007bff;
+            color: #fff;
+            padding: 10px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background-color: #0056b3;
+        }
+
+        ol {
+            li {
+                margin-bottom: 0.7rem;
+            }
+        }
+
+        .instruction-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .instruction-img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* Modal styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+            justify-content: center;
+            align-items: center;
+            overflow: auto;
+        }
+
+        .modal-content {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 800px;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .close:hover,
+        .close:focus {
+            color: #000;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        /* Style for hidden image */
+        .hidden-image {
+            display: none;
+            margin-top: 20px;
+            max-width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+    <div style="display: flex;font-size: 1.8rem;text-align: center;">
+     
+        <div style="width: 50%;text-align: center;">
+            <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">
+         <a href="https://github.com/WayToSucceed-Coding/student_scores.git" target="_blank" class="button">👉🏽 Data set</a>
+    </p>
+        </div>
+        <div style="width: 50%;text-align: center;">
+            <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">
+         <a href="https://colab.research.google.com/drive/1vjJ02iSH92AyJWcbTdbM0oVmQD79nmHU?usp=sharing" target="_blank" class="button">👉🏽 Project Template</a>
+    </p>
+        </div>
+    </div>
+    <div class="container">
+
+        <h1>Predicting Study Hours and Exam Scores Using Linear Regression</h1>
+        <p style="font-size: 1.5rem;text-align: left;">
+        In this project, you will explore how the number of hours a student studies relates to their exam score. You will visualize the data, train a <b>Linear Regression model</b>, evaluate its performance, and use it to predict exam scores for new students. 
+        </p>
+      
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b style="color: blueviolet;">Task 1: Open Project Template</b>
+<br>Open the <b>Project Template</b> link.
+<br><br><b style="color: blueviolet;">Task 2: Upload and Load the Dataset</b>
+<br><b>Step 1:</b> Click the <b>Files icon</b> on the left sidebar in <b>Google Colab</b>.
+<br><b>Step 2:</b> Click the <b>Upload button</b> and upload the file <b>study_scores.csv</b> from your computer.
+<br><b>Step 3:</b> Import the <b>pandas</b> library and give it the nickname <b>pd</b>.
+<br><b>Step 4:</b> Import the <b>pyplot module</b> from the <b>matplotlib</b> library and give it the nickname <b>plt</b>.
+<br><b>Step 5:</b> Read the CSV file <b>study_scores.csv</b> using the <b>read_csv()</b> function and store it in a <b>DataFrame</b> named <b>df</b>.
+<br><b>Step 6:</b> Display the first <b>5 rows</b> of the DataFrame using the <b>head()</b> method.
+<br><br><b style="color: blueviolet;">Task 3: Explore the Data</b>
+<br><b>Step 1:</b> Check the <b>shape</b> of the dataset using <b>df.shape</b>.
+<br><b>Step 2:</b> Check for <b>missing values</b> using <b>df.isnull().sum()</b>.
+<br><b>Step 3:</b> Create a <b>scatter plot</b> showing the relationship between <b>study hours</b> and <b>exam scores</b> using:
+<br><b>df['study_hours']</b> as the x-values and
+<br><b>df['exam_score']</b> as the y-values.
+<br><b>Step 4:</b> Add a <b>title</b> and axis labels using <b>title()</b>, <b>xlabel()</b>, and <b>ylabel()</b>.
+<br><b>Step 5:</b> Display the chart using <b>show()</b>.
+<br><br><b style="color: blueviolet;">Task 4: Prepare Data for Machine Learning</b>
+<br><b>Step 1:</b> Separate the input and output variables.
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>Store <b>study_hours</b> in <b>X</b> using <b>double brackets</b> so it remains a <b>DataFrame</b>.</li>
+<li>Store <b>exam_score</b> in <b>y</b> using <b>single brackets</b>.</li>
+        </ul>
+        <p style="font-size: 1.5rem;text-align: left;">
+            <br><b>Step 2:</b> Import <b>train_test_split</b> from <b>sklearn.model_selection.</b>
+<br><b>Step 3:</b> Split the data into <b>training</b> and <b>testing</b> sets using <b>test_size=0.2</b> and <b>random_state=42</b>.
+<br>Store the results in <b>X_train</b>, <b>X_test</b>, <b>y_train</b>, and <b>y_test</b>.
+<br><br><b style="color: blueviolet;">Task 5: Train the Linear Regression Model</b>
+<br><b>Step 1:</b> Import <b>LinearRegression</b> from <b>sklearn.linear_model</b>.
+<br><b>Step 2:</b> Create a <b>model object</b> using <b>LinearRegression()</b>.
+<br><b>Step 3:</b> Train the model using the <b>fit()</b> method with <b>X_train</b> and <b>y_train</b>.
+<br><br><b style="color: blueviolet;">Task 6: Evaluate the Model</b>
+<br><b>Step 1:</b> Use the <b>predict()</b> method on <b>X_test</b> to generate predicted exam scores and store them in <b>test_predictions</b>.
+<br><b>Step 2:</b> Create a <b>DataFrame</b> with two columns named <b>Actual</b> and <b>Predicted</b> using <b>y_test.values</b> and <b>test_predictions</b>.
+<br><b>Step 3:</b> Import <b>mean_absolute_error</b> and <b>r2_score</b> from <b>sklearn.metrics</b>.
+<br><b>Step 4:</b> Calculate the <b>MAE</b> and <b>R² score</b> using <b>y_test</b> and <b>test_predictions</b>.
+<br><br><b style="color: blueviolet;">Task 7: Predict a New Student’s Score</b>
+<br><b>Step 1:</b> Ask the user to enter how many <b>hours they studied</b> using the <b>input()</b> function.
+<br><b>Step 2:</b> Convert the input into an <b>integer</b> using <b>int()</b>.
+<br><b>Step 3:</b> Use the <b>predict()</b> method of the model to estimate the <b>exam score</b>.
+<br><b>Step 4:</b> Print the <b>predicted exam score</b>.
+        </p>
+
+
+       
+<!--        
+ <div style="text-align: left;">
+            <button class="button" id="showImageBtn">Sample Output</button>
+        </div> -->
+
+        <!-- Hidden Images -->
+
+        <img style="width: 60%;" src="1.gif" alt="Sample GIF" id="sampleImage1" class="hidden-image">
+      
+       
+
+      
+
+   
+
+    </div>
+
+    <script>
+        // Get the image and button elements
+
+        var image1 = document.getElementById("sampleImage1");
+
+        var button = document.getElementById("showImageBtn");
+
+        // When the user clicks the button, toggle the visibility of both images
+        button.onclick = function () {
+            if (image1.style.display === "none" || image1.style.display === "") {
+
+                image1.style.display = "block"; // Show the second image
+            } else {
+
+                image1.style.display = "none"; // Hide the first image
+                // Hide the second image
+            }
+        }
+    </script>
+
+</body>
+
+</html>
